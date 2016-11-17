@@ -1,5 +1,3 @@
-# UBUNTU: Run plexupdate.sh with crontab
-
 Some assumptions, which MUST be replaced with correct values for your system:
 
 1. Your username on your machine is ```john```
