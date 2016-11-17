@@ -1,11 +1,12 @@
+# Welcome
 This wiki holds tips and tricks and various information regarding the use of plexupdate.sh
 
-# Run plexupdate.sh on a schedule
+## Run plexupdate.sh on a schedule
 
 * [[Ubuntu: Run plexupdate.sh from cron]]
 * [[Running plexupdate daily as a systemd timer]]
 
-# Why should I use a config file?
+## Why should I use a config file?
 
 Because putting your plexpass account information inside a script is a bad idea. Typically ```plexupdate.sh``` is run as root, which has a nice sideeffect, you can essentially make the plexupdate configuration file readable by you only or even just root, preventing other users to see your password. 
 
