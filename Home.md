@@ -1,4 +1,3 @@
-# Welcome
 This wiki holds tips and tricks and various information regarding the use of plexupdate.sh
 
 ## Run plexupdate.sh on a schedule
