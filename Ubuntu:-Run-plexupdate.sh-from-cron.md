@@ -76,3 +76,4 @@ The resulting script is run on a weekly basis and by virtue of running via cron,
 1. Do not forget to change username from ```john``` to whatever you're logging in as
 2. Enter you **own** plexpass credentials, these are obviously fake :-)
 3. This works on ubuntu, might need slight tweaks for other distros (feel free to add new sections describing how)
+4. All paths should be absolute in the configuration file AND in the cron script, or you'll run into issues.
