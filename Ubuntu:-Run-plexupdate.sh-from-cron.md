@@ -24,6 +24,14 @@ git clone https://github.com/mrworf/plexupdate.git
 
 ## Step 2: Configuration
 
+Let's create your config file for plexupdate.sh
+
+```
+nano -w ~/plexupdate.conf
+```
+
+Copy-n-paste the next section (but make necessary changes for your own login and download directory):
+
 ```
 USER='john.doe@void.com'
 PASS='aw3$0m3!'
@@ -34,9 +42,13 @@ AUTOUPDATE=yes
 CRON=yes
 ```
 
+Hit ```CTRL-X``` and answer yes to save the changes as ```/home/john/plexupdate.conf```.
+
 ## Creating a cron script
 
-After you've saved this as ```/home/john/plexupdate.conf``` we have to create the cronjob. On ubuntu, this is fairly easy, just open a new file as root:
+To run plexupdate.sh on a schedule, we have to create the cronjob. On ubuntu, this is fairly easy. I'm going to suggest you run the update on a weekly schedule to avoid hammering every day. Feel free to change weekly to any of the other ```/etc/cron.*``` *however*, avoid ```/etc/cron.d```, since it's something else. 
+
+Anyway, to open a new file as root:
 
 ```
 sudo nano -w /etc/cron.weekly/plexupdate
@@ -57,7 +69,7 @@ Hit ```CTRL-X``` and answer yes to save the changes. Next, make the file executa
 sudo chmod +x /etc/cron.weekly/plexupdate
 ```
 
-The resulting script is run on a weekly basis and by virtue of running via cron, it's ROOT by default, so no need to sudo or otherwise do special tricks.
+The resulting script is run on a weekly basis and by virtue of running via cron, it's ROOT by default, so no need to sudo or otherwise do special tricks. The ```exit $?``` simply passes on the exit code from ```plexupdate.sh``` to cron.
 
 ## Notes
 
