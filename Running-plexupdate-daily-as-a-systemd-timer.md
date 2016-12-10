@@ -1,3 +1,7 @@
+## This is deprecated, please see use ```extras/installer.sh``` which will setup both automatic updates of plex media server and plexupdate.sh as well.
+
+*****
+
 Assuming the path to plexupdate.sh is `/root/plexupdate/plexupdate.sh`
 
 Place the following into `/etc/systemd/system/plexupdate.service`:
