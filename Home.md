@@ -2,8 +2,7 @@ This wiki holds tips and tricks and various information regarding the use of ple
 
 ## Run plexupdate.sh on a schedule
 
-* [[Ubuntu: Run plexupdate.sh from cron]]
-* [[Running plexupdate daily as a systemd timer]]
+This has been made very easy, just use the ```installer.sh``` found under ```extras/``` and follow the steps. It will allow you to setup both a schedule and automatic updates.
 
 ## Why should I use a config file?
 
