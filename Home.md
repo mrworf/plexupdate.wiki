@@ -1,4 +1,4 @@
-This wiki holds tips and tricks and various information regarding the use of plexupdate.sh
+![plexupdate](http://i.imgur.com/ThY5Rvl.png)
 
 ## Run plexupdate.sh on a schedule
 
