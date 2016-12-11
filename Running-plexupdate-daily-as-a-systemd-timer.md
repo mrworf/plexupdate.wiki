@@ -1,4 +1,4 @@
-## This is deprecated, please see use ```extras/installer.sh``` which will setup both automatic updates of plex media server and plexupdate.sh as well.
+Note! This section probably needs updating since `plexupdate.sh` has changed since this was written
 
 *****
 
