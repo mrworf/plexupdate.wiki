@@ -1,3 +1,9 @@
+## Deprecated
+
+Please use `installer.sh` found under `extras/` which will do this for you and also guide you through the process so you get automatic updates, etc.
+
+******
+
 Some assumptions, which MUST be replaced with correct values for your system:
 
 1. Your username on your machine is ```john```
