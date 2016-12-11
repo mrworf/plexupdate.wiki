@@ -10,7 +10,7 @@ Because putting your plexpass account information inside a script is a bad idea.
 
 Obviously, this might be a bit overdramatic since you're not likely running a multi-user setup at home, but in general, in the unix/linux community, placing ones credentials inside a script is frowned upon and makes it difficult to easily share the script since it now holds confidential information.
 
-## I miss `.plexupdate`
+## I want a per-user `.plexupdate` file back
 
 If you desperately want the old behavior, please add the following to `/etc/plexupdate.conf` :
 
