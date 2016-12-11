@@ -10,7 +10,7 @@ After=network.target
 # Requires=mnt-vol_raid.mount
 
 [Service]
-ExecStart=/root/plexupdate/plexupdate.sh -a -d -p -s -u
+ExecStart=/root/plexupdate/plexupdate.sh -a -d -p -s -U
 ```
 
 And the following into `/etc/systemd/system/plexupdate.timer`
