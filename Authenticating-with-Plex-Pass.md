@@ -7,7 +7,7 @@ When you tell plexupdate to use Plex Pass releases, we have to authenticate with
 3. If plexupdate can't find your Plex Media Server installation directory, we will attempt to get a token directly from Plex by prompting you for your email address and password. These are only used for fetching the token and will never be written to disk.
 
 ## Troubleshooting
-
+### Double-check your paths
 If you have Plex Media Server installed locally but you get prompted for your email password anyway we probably just can't find the token.
 
 By default, plexupdate will check for:
@@ -15,8 +15,12 @@ By default, plexupdate will check for:
    2. `/var/lib/plexmediaserver/Library/Application Support/`
    3. `$HOME/Library/Application Support/`
 
-If we find the folder we will try to look for `Plex Media Server/Preferences.xml` inside of it and extract your token from there. If you know that your Plex Media Server is installed in one of those 3 locations then it is possible that your server just hasn't been claimed properly. Access your server through the web UI, click on your profile icon in the top right and click "Sign Out". Then log in again and try plexupdate again. 
+If we find the folder we will try to look for `Plex Media Server/Preferences.xml` inside of it and extract your token from there.
 
+### Be sure your server is claimed
+If you know that your Plex Media Server is installed in one of those 3 locations then it is possible that your server just hasn't been claimed properly. Access your server through the web UI, click on your profile icon in the top right and click "Sign Out". Then log in again and try plexupdate again. 
+
+### Manually fetch your token
 Finally, you can manually retrieve your token using your email and password and then store it in your `/etc/plexupdate.conf`. The easiest way to do this is to just run `extras/installer.sh` from your installation directory. Alternatively, you can manually fetch your token by doing the following:
 
 ```
