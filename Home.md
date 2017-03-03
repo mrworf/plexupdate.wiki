@@ -21,15 +21,3 @@ fi
 ```
 
 This will make `plexupdate.sh` look in current user's home directory for configuration file. But this should be considered a stop-gap solution and is **not** officially endorsed.
-
-## What email and password are the instructions referring to?
-
-The email and password for http://plex.tv ... If you don't have an email and password, then you can run `plexupdate.sh` in public mode by setting `PUBLIC=yes` in `/etc/plexupdate.conf`.
-
-## My password is rejected even though I know it's correct
-
-If you use certain characters (such as `$`) in your password, bash will interpret that as a reference to a variable. To resolve this, enclose your password within single quotes (`'`) instead of the normal quotes (`"`).
-
-i.e. `PASS="MyP4$$w0rD"` will not work, but changing to it to `PASS='MyP4$$w0rD'` will
-
-If it's still not working, run `plexupdate.sh` with `-v` which prints out the email and password used to login which might help you understand what the problem is.
