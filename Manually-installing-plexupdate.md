@@ -16,32 +16,7 @@ wget https://github.com/mrworf/plexupdate/archive/master.zip && unzip master.zip
 ```
 Note that unzip is required (`sudo apt-get install unzip`).
 
-## 2. Setting it up
-
-In order to use `plexupdate.sh`, it's recommended you create a configuration file.
-
-```
-sudo nano -w /etc/plexupdate.conf
-```
-
-In the newly opened editor, insert the following (and make *sure* to change email and password)
-
-```
-EMAIL='john.doe@void.com'
-PASS='verySecretPassword'
-DOWNLOADDIR='/tmp/'
-```
-
-This will make `plexupdate.sh` login and download the latest version and save it to /tmp/ folder.
-
-If you don't have PlexPass, you can still use `plexupdate.sh`, just set `PUBLIC=yes` instead. The section above becomes
-
-```
-PUBLIC=yes
-DOWNLOADDIR='/tmp/'
-```
-
-## 3. Cronjob
+## 2. Cronjob
 
 You might be more interested in running this on a regular basis. To accomplish this, we need to do the following. Locate the `extras` folder which was included with plexupdate. In this folder you'll find `cronwrapper`. You need to "symlink" this into `/etc/cron.daily/`. Symlink means we tell the system that there should be reference/link to the file included in plexupdate. By not copying, we will automatically get updates to the `cronwrapper` when we update plexupdate.
 
