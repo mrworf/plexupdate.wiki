@@ -1,6 +1,6 @@
 ## 1. Getting the code
 
-####Using git to clone (recommended)
+#### Using git to clone (recommended)
 ```
 git clone https://github.com/mrworf/plexupdate.git
 ```
@@ -8,7 +8,7 @@ Note that git is required (`sudo apt-get install git`)
 
 This is the recommended way to install plexupdate. Using git allows you to know when a new version is available as well allowing plexupdate to keep itself up to date (with the AUTOUPDATE option).
 
-####Using wget and unzip
+#### Using wget and unzip
 
 Download it as a [zip file](https://github.com/mrworf/plexupdate/archive/master.zip) and unzip it on your server.
 ```
