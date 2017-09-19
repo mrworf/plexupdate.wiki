@@ -25,8 +25,7 @@ Finally, you can manually retrieve your token using your email and password and 
 
 ```
 cd <your plexupdate installation folder>
-ln -s plexupdate-core get-plex-token
-./get-plex-token
+bash -c 'source plexupdate-core' get-plex-token
 ```
 
 Once you have your token, just edit `/etc/plexupdate.conf` and add a line that reads `TOKEN=<your token here>`.
