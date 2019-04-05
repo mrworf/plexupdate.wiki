@@ -1,4 +1,4 @@
-Assuming the path to plexupdate.sh is `/root/plexupdate/plexupdate.sh`
+Assuming the path to plexupdate.sh is `/opt/plexupdate/plexupdate.sh`
 
 Place the following into `/etc/systemd/system/plexupdate.service`:
 
@@ -10,7 +10,7 @@ After=network.target
 # Requires=mnt-vol_raid.mount
 
 [Service]
-ExecStart=/etc/plexupdate/plexupdate.sh --config /etc/plexupdate.conf
+ExecStart=/opt/plexupdate/plexupdate.sh --config /etc/plexupdate.conf
 ```
 
 And the following into `/etc/systemd/system/plexupdate.timer`
